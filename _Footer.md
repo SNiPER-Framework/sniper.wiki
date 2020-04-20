@@ -1,1 +1,1 @@
-Institute of High Energy Physics and Shandong University.
+Contributions and bug reports are welcome!
