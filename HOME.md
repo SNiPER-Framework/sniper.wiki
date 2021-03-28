@@ -1,4 +1,4 @@
-### Plans for 2020
+### Plans
 
 - [X] Replace CMT by CMake completely
 - [X] Use Python3 by default
