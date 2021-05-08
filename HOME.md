@@ -1,4 +1,6 @@
 ### Plans
 
-- [ ] Config a job from JSON
-- [ ] Better examples
+- [ ] Timer & Profiling (performance measurement) services
+- [ ] Web(Jupyter?)-based user interface
+    - [ ] Monitoring
+    - [ ] Controlling
